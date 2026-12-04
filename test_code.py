@@ -44,3 +44,4 @@ def test_sum_of_squares_accepts_a_generator():
     values = (value for value in [-2, 0, 2])
 
     assert sum_of_squares(values) == 8
+    
